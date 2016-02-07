@@ -1,2 +1,24 @@
 Research Tasks:
 
+
+A.) The Paper: noSQL Cloud Database vs Local Database.
+
+Intro: 
+
+Cloud based systems have been constantly growing in popularity over the years now that people have come to terms that a.) Their data is everywhere already, what's the point in trying to hide it b.) Significant advancements have been made to ensure data is protected and secure even though it is stored in the Cloud. Along with the growing popularity there of course has been some significant breakthroughs and platforms offered to individuals willing to store their data in the cloud.
+
+For the purpose of this paper the primary focus will be on the back-end of any secure application / service - more specifically, where the data is stored. 
+
+
+Sources: 
+
+1.) https://www.youtube.com/watch?v=rRoy6I4gKWU
+
+
+
+Upcoming Tasks:
+
+B.) The Platform
+C.) The Problem
+
+
