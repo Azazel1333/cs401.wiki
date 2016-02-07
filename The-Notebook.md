@@ -1,7 +1,7 @@
 Research Tasks:
 
 
-A.) The Paper: noSQL Cloud Database vs Local Database.
+A.) The Paper: Cloud Database Benefits & Constrains / Risks
 
 Intro: 
 
