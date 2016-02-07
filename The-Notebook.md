@@ -9,6 +9,11 @@ Cloud based systems have been constantly growing in popularity over the years no
 
 For the purpose of this paper the primary focus will be on the back-end of any secure application / service - more specifically, where the data is stored. 
 
+Points:
+* Fault tolerance
+* Low Maintenance (ie updates and patches are managed by provider)
+* 
+
 
 Sources: 
 
