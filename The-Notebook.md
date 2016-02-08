@@ -14,8 +14,12 @@ Points:
 * Low Maintenance (ie updates and patches are managed by provider)
 * 
 
+Primary Focus: Data Encryption on the Cloud. More specifically, Homomorphic encryption & the capability of processing Encrypted data on the cloud without the use of decryption.
 
-Sources: 
+SOURCE: http://www.iaeng.org/publication/WCE2012/WCE2012_pp536-539.pdf
+
+
+Other Sources: 
 
 1.) https://www.youtube.com/watch?v=rRoy6I4gKWU
 
@@ -24,6 +28,7 @@ Sources:
 Upcoming Tasks:
 
 B.) The Platform
+
 C.) The Problem
 
 
