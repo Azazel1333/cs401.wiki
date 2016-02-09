@@ -1,15 +1,56 @@
 Research Tasks:
 
 
-A.) The Paper: Cloud Database Benefits & Constrains / Risks
+A.) The Paper: Homogeneous Encryption Schemes applied to Cloud Based Data
+
+STATUS: Paper is Written, working on presentation materials.
+EXPECTED DATE OF COMPLETION: Feb 13th
 
 Intro: 
 
 Cloud based systems have been constantly growing in popularity over the years now that people have come to terms that a.) Their data is everywhere already, what's the point in trying to hide it b.) Significant advancements have been made to ensure data is protected and secure even though it is stored in the Cloud. Along with the growing popularity there of course has been some significant breakthroughs and platforms offered to individuals willing to store their data in the cloud.
 
-For the purpose of this paper the primary focus will be on the back-end of any secure application / service - more specifically, where the data is stored. 
+For the purpose of this paper the primary focus will be on the back-end of any secure application / service - more specifically, where the data is stored, how it is stored, and potential security solutions to the data that has been stored.
 
-Points:
+The Problem: Performing Computations on Encrypted Data in the Cloud - Without Decryption.
+
+Potential Solution: Homomorphic Cryptography  
+
+What is Homomorphic Cryptography?
+
+Homomorphic Cryptography is an encryption method that allows operations to be performed on the Encrypted data. More specifically, when storing data in the cloud, you can utilize the resources of the cloud server to perform operations on the Encrypted data WITHOUT providing the encryption key(s). Thus, ensuring that your data is forever encrypted and only decrypted by the client when the data is pulled.
+
+The Benefits of Homomorphic Cryptography?
+
+It's quite simple. Security and Performance:
+
+Security:
+1.) You never expose external sources to the raw data (the data pre-encryption).
+
+
+Performance:
+1.) If you wanted to ensure security and still perform operations on your data, you would have to follow the following process:
+      a.) Pull Encrypted data from the server
+
+      b.) Decrypt the data
+
+      c.) Perform Operations
+
+      d.) Re-encrypt the data
+
+      e.) Send the data back to the server
+
+Issues with this Process: There are a LOT of steps involved. Heavy usage of bandwidth. ALL operations must be performed locally.
+
+2.) Provide the server with the encryption key(s) necessary to decrypt and perform the operations.
+
+      a.) Solves the performance issue but introduces a Security issue: The encryption key is now on the server. If the       server is ever attacked, your data is vulnurable AND the key to decrypt the data is conveniently available for the attacker.
+
+Issues: Security...
+
+
+
+Benefits of Cloud Server (point-form):
 * Fault tolerance
 * Low Maintenance (ie updates and patches are managed by provider)
 * 
@@ -25,6 +66,7 @@ Other Sources:
 
 2.) http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.473.6825&rep=rep1&type=pdf (*2*)
 
+3.) https://crypto.stanford.edu/craig/craig-thesis.pdf (*3*)
 
 (*#*) - Denotes academic papers related to the topic. Lowest number (*1*) indicates topic paper for Critique.
 
@@ -32,8 +74,20 @@ Other Sources:
 
 Upcoming Tasks:
 
-B.) The Platform
 
-C.) The Problem
 
+B.) The Platform: Google Datastore?
+
+STATUS: Paper is Written, working on presentation materials.
+EXPECTED DATE OF COMPLETION: Feb 22nd.
+
+
+
+C.) The Problem: TBD
+
+STATUS: Determining Topic
+EXPECTED DATE OF COMPLETION: End of Feb.
+
+
+The Project:
 
