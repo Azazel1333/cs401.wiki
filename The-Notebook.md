@@ -4,6 +4,7 @@ Research Tasks:
 A.) The Paper: Homogeneous Encryption Schemes applied to Cloud Based Data
 
 STATUS: Paper is Written, working on presentation materials.
+
 EXPECTED DATE OF COMPLETION: Feb 13th
 
 Intro: 
@@ -79,6 +80,7 @@ Upcoming Tasks:
 B.) The Platform: Google Datastore?
 
 STATUS: Paper is Written, working on presentation materials.
+
 EXPECTED DATE OF COMPLETION: Feb 22nd.
 
 
@@ -86,6 +88,7 @@ EXPECTED DATE OF COMPLETION: Feb 22nd.
 C.) The Problem: TBD
 
 STATUS: Determining Topic
+
 EXPECTED DATE OF COMPLETION: End of Feb.
 
 
