@@ -75,6 +75,10 @@ Other Sources:
 
 3.) https://crypto.stanford.edu/craig/craig-thesis.pdf (*3*)
 
+4.) https://gcn.com/articles/2013/06/13/encryption-end-to-end-cloud-security.aspx
+
+5.) http://www2.technologyreview.com/article/423683/homomorphic-encryption/
+
 (*#*) - Denotes academic papers related to the topic. Lowest number (*1*) indicates topic paper for Critique.
 
 
