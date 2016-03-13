@@ -113,16 +113,24 @@ Be able to lock and unlock a household door VIA an APP. Phone will send code to 
 Components required:
 
 1.) Electric Door Strike
+
 2.) Transistor
+
 3.) Breadboard + misc cables to handle connection states
+
 4.) Any cloud platform to process the request
+
 5.) Simple app deployment tool / builder. 
+
 
 Additional features (if time permits):
 
 1.) Bluetooth fallback in the event that htere is no internet connection available
+
 2.) Encryption VIA the app prior to sending to the cloud
+
 3.) Following step 2 we would need a decryption protocol executed once the encrypted code is received by the PI
+
 
 
 Sources:
