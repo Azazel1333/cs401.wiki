@@ -104,3 +104,25 @@ Expected Date of Completion: End of Feb.
 
 ## The Project:
 
+Raspberry PI powered Electric Door Strike
+
+Goal of the project:
+
+Be able to lock and unlock a household door VIA an APP. Phone will send code to server in the Cloud where it will then be processed and sent to the PI. PI will then confirm correct code and send power to the Door Strike to unlock the door.
+
+Components required:
+
+1.) Electric Door Strike
+2.) Transistor
+3.) Breadboard + misc cables to handle connection states
+4.) Any cloud platform to process the request
+5.) Simple app deployment tool / builder. 
+
+Additional features (if time permits):
+
+1.) Bluetooth fallback in the event that htere is no internet connection available
+2.) Encryption VIA the app prior to sending to the cloud
+3.) Following step 2 we would need a decryption protocol executed once the encrypted code is received by the PI
+
+
+Sources:
