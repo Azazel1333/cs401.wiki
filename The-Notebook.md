@@ -3,7 +3,7 @@
 
 ### A.) The Paper: Homogeneous Encryption Schemes applied to Cloud Based Data
 
-**STATUS:** Paper is Written, working on presentation materials.
+**STATUS:** Submitted & Presentation is complete
 
 **Expected Date of Completion:** Feb 13th
 
