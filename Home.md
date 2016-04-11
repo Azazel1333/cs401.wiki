@@ -1,1 +1,1 @@
-Welcome to the cs401 wiki!
+Please visit the Notebook by clicking it's link in the right hand corner.
