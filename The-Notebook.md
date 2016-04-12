@@ -95,11 +95,11 @@ Expected Date of Completion: Feb 22nd.
 
 
 
-### C.) The Problem: TBD
+### C.) Future / Past: Antikythera Mechanism
 
-STATUS: Determining Topic
 
-Expected Date of Completion: End of Feb.
+
+http://www.smithsonianmag.com/history/decoding-antikythera-mechanism-first-computer-180953979/?no-ist
 
 
 ## The Project:
@@ -134,3 +134,15 @@ Additional features (if time permits):
 
 
 Sources:
+
+1.)	http://www.androidhive.info/2012/05/how-to-connect-android-with-php-mysql/ 
+2.)	https://www.youtube.com/watch?v=ryY7Dy3z-7Q
+3.)	http://mobilesiri.com/json-parsing-in-android-using-android-studio/
+4.)	http://www.instructables.com/id/Easy-Bluetooth-Enabled-Door-Lock-With-Arduino-An/ 
+5.)	http://developer.android.com/tools/device.html
+6.)	http://developer.android.com/tools/extras/oem-usb.html
+7.)	https://github.com/Azazel1333/cs401
+8.)	http://adbdriver.com/downloads/
+9.)	https://www.raspberrypi.org/downloads/raspbian/
+10.)	https://www.amazon.ca/Generic-Electric-Strike-Secure-Control/dp/B00YRATUKU/ref=sr_1_sc_1?ie=UTF8&qid=1459451288&sr=8-1-spell&keywords=door+striek
+
