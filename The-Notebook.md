@@ -97,7 +97,7 @@ Expected Date of Completion: Feb 22nd.
 
 ### C.) Future / Past: Antikythera Mechanism
 
-
+The Antikythera Mechanism is a mechanism approximately 2000 years old. Many articles say that it was a device that was used for making astronomical readings. Built by the ancient Greeks, this mechanism is a collection of gears brought together much like a clock and as such it is considered to be the oldest computer in the world. 
 
 http://www.smithsonianmag.com/history/decoding-antikythera-mechanism-first-computer-180953979/?no-ist
 
